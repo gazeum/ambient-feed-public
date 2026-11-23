@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-11-16T14:23:05Z",
-  "total": 2877,
+  "generated": "2026-11-23T16:56:33Z",
+  "total": 2892,
   "sources": [
     {
       "id": "art-gallery",
@@ -27,8 +27,8 @@
     {
       "id": "google-photos",
       "name": "Google Photos",
-      "description": "408 images",
-      "count": 408,
+      "description": "423 images",
+      "count": 423,
       "manifestUrl": "https://raw.githubusercontent.com/gazeum/ambient-feed-public/main/categories/google-photos/entries.json"
     }
   ]
